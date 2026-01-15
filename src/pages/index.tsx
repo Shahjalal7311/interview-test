@@ -63,17 +63,19 @@ export default function Home(){
             pr: "22px",
             pb: "8px",
             pl: "22px",
-            opacity: .7,
+            opacity: 1,
             cursor: "pointer",
             transition: "background-color 0.2s",
             "&:hover": {
               backgroundColor: "transparent",
-              opacity: 1,
+              opacity: allChecked ? 1 : .7,
               "& .checkbox-box": {
                 opacity: 1,
+                backgroundColor: allChecked ? "white" : "transparent",
+                border: allChecked ? "1.5px solid #CDCDCD" : "1.5px solid #CDCDCD",
                 "& .check-icon": {
                   display: "block",
-                  color: "#CDCDCD",
+                  color: allChecked ? "#CDCDCD" : "#CDCDCD",
                 },
               },
             },
@@ -88,6 +90,7 @@ export default function Home(){
               lineHeight: "130%",
               letterSpacing: "0px",
               verticalAlign: "middle",
+              opacity: 1,
             }}
           >
             All pages
@@ -138,14 +141,16 @@ export default function Home(){
               pr: "22px",
               pb: "8px",
               pl: "22px",
-              opacity: checkedPages[index] ? 1 : .7,
+              opacity: 1,
               cursor: "pointer",
               transition: "background-color 0.2s",
               "&:hover": {
                 backgroundColor: "transparent",
-                opacity: 1,
+                opacity: checkedPages[index] ? 1 : .7,
                 "& .checkbox-box": {
                   opacity: 1,
+                  backgroundColor: checkedPages[index] ? "white" : "transparent",
+                  border: checkedPages[index] ? "1.5px solid #CDCDCD" : "1.5px solid #CDCDCD",
                   "& .check-icon": {
                     display: "block",
                     color: "#CDCDCD",
@@ -163,6 +168,7 @@ export default function Home(){
                 lineHeight: "130%",
                 letterSpacing: "0px",
                 verticalAlign: "middle",
+                opacity: 1,
               }}
             >
               {page}
